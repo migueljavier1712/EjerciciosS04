@@ -1,0 +1,60 @@
+//SISTEMA ENERGIA JUGADOR
+public class EJERCICIO : MonoBehaviour
+{
+    int energiaActual = 20;
+    int costoHabilidad = 5;
+
+    void Start()
+    {
+        int energia = energiaActual - costoHabilidad;
+
+        Debug.Log("Tu energia restante es: " + energia);
+    }
+}
+
+
+
+// VERIFICACION DE COFRE ESPECIAL
+public class EJERCICIO : MonoBehaviour
+{
+    [SerializeField] bool tieneLlave = false;
+    [SerializeField] bool espacioDisponible = false;
+
+    void Start()
+    {
+        if (tieneLlave == true && espacioDisponible == true) 
+        {
+            Debug.Log("Cofre abierto.");
+        }
+        else
+        {
+            Debug.Log("No puedes abrir el cofre.");
+        }
+    }
+}
+
+
+// CONTROL DE VIDA CRITICA
+public class EJERCICIO : MonoBehaviour
+{
+    public int vidaActual = 50;
+    public int dañoRecibido = 60;
+
+    void Start()
+    {
+        int vida = vidaActual - dañoRecibido;
+        if (vida > 30)
+        {
+            Debug.Log("Jugador estable.");
+        }
+        else if (vida > 0 && vida < 31)
+        {
+            Debug.Log("Jugador en peligro");
+        }
+        else
+        {
+            Debug.Log("Game Over");
+        }
+
+    }
+}
